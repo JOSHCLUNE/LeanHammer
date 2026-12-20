@@ -6,22 +6,22 @@ defaultTargets = ["Hammer"]
 [[require]]
 name = "PremiseSelection"
 scope = "chasenorman"
-rev = "v4.36.0"
+rev = "v4.37.0"
 
 [[require]]
 name = "«aesop»"
 git = "https://github.com/leanprover-community/aesop"
-rev = "v4.36.0"
+rev = "v4.37.0"
 
 [[require]]
 name = "«Smt»"
 git = "https://github.com/ufmg-smite/lean-smt.git"
-rev = "c11ac54de44b5e0218ac01239d70c7bd9950ef87" # no_mathlib branch
+rev = "0f959736c07c7f0b49812b84bf4ef8b3534a6c3b" # no_mathlib branch
 
 [[require]]
 name = "«Duper»"
 git = "https://github.com/leanprover-community/duper.git"
-rev = "v4.36.0"
+rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Hammer"
